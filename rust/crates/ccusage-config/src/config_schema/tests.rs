@@ -267,6 +267,7 @@ fn generated_schema_keeps_legacy_root_definition_shape() {
             "hermes",
             "kilo",
             "kimi",
+            "mcode",
             "opencode",
             "openclaw",
             "pi",

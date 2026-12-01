@@ -30,6 +30,7 @@ mod adapter {
     pub(crate) use ccusage_adapter_hermes as hermes;
     pub(crate) use ccusage_adapter_kilo as kilo;
     pub(crate) use ccusage_adapter_kimi as kimi;
+    pub(crate) use ccusage_adapter_mcode as mcode;
     pub(crate) use ccusage_adapter_openclaw as openclaw;
     pub(crate) use ccusage_adapter_opencode as opencode;
     pub(crate) use ccusage_adapter_pi as pi;
@@ -72,6 +73,7 @@ fn report_runner(agent: StandardAgent) -> fn(AgentCommandArgs) -> Result<()> {
         StandardAgent::ZCode => adapter::zcode::run,
         StandardAgent::Cline => adapter::cline::run,
         StandardAgent::Dsh => adapter::dsh::run,
+        StandardAgent::Mcode => adapter::mcode::run,
         StandardAgent::OpenCode => run_opencode,
     }
 }

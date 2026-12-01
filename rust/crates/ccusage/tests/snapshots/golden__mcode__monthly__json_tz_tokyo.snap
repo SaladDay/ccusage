@@ -1,0 +1,86 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage mcode monthly --offline --json --timezone Asia/Tokyo
+---
+exit: 0
+--- stdout ---
+{
+  "monthly": [
+    {
+      "cacheCreationTokens": 300,
+      "cacheReadTokens": 6500,
+      "inputTokens": 1800,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 6500,
+          "cost": 0.0006524999999999999,
+          "inputTokens": 1800,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 400
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "month": "2025-12",
+      "outputTokens": 400,
+      "totalCost": 0.0006524999999999999,
+      "totalTokens": 9000
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1328,
+      "inputTokens": 600,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "cost": 0.000258,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 128,
+          "cost": 0.00006941999999999998,
+          "inputTokens": 250,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 50,
+          "missingPricing": true,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3",
+        "MiniMax-M3.1-Flash",
+        "minimax-mystery-1"
+      ],
+      "month": "2026-01",
+      "outputTokens": 135,
+      "totalCost": 0.00032742,
+      "totalTokens": 2063
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 300,
+    "cacheReadTokens": 7828,
+    "inputTokens": 2400,
+    "outputTokens": 535,
+    "totalCost": 0.0009799199999999998,
+    "totalTokens": 11063,
+    "unpricedModels": [
+      "minimax-mystery-1"
+    ]
+  }
+}
+
+--- stderr ---

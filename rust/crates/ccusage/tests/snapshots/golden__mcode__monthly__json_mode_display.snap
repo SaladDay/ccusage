@@ -1,0 +1,82 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage mcode monthly --offline --json --mode display
+---
+exit: 0
+--- stdout ---
+{
+  "monthly": [
+    {
+      "cacheCreationTokens": 300,
+      "cacheReadTokens": 7700,
+      "inputTokens": 2100,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 6500,
+          "cost": 0.0,
+          "inputTokens": 1800,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 400
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M3"
+      ],
+      "month": "2025-12",
+      "outputTokens": 480,
+      "totalCost": 0.0,
+      "totalTokens": 10580
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 128,
+      "inputTokens": 300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 128,
+          "cost": 0.0,
+          "inputTokens": 250,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 50,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "minimax-mystery-1"
+      ],
+      "month": "2026-01",
+      "outputTokens": 55,
+      "totalCost": 0.0,
+      "totalTokens": 483
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 300,
+    "cacheReadTokens": 7828,
+    "inputTokens": 2400,
+    "outputTokens": 535,
+    "totalCost": 0.0,
+    "totalTokens": 11063
+  }
+}
+
+--- stderr ---

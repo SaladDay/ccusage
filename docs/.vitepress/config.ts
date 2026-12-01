@@ -117,6 +117,7 @@ export default defineConfig({
 						{ text: 'Grok Build CLI', link: '/guide/grok/' },
 						{ text: 'ZCode', link: '/guide/zcode/' },
 						{ text: 'DeepSeek Harness', link: '/guide/dsh/' },
+						{ text: 'MiniMax Code', link: '/guide/mcode/' },
 						{ text: 'Source Support Q&A', link: '/guide/source-support-qa' },
 					],
 				},

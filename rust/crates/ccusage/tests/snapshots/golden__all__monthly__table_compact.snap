@@ -11,7 +11,7 @@ exit: 0
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - ZCode              │ - gpt-5                   │         11 │         7 │       $0.00 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2025-12  │ All                  │                           │    129,543 │    30,114 │      $21.17 │
+│ 2025-12  │ All                  │                           │    131,643 │    30,594 │      $21.17 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Amp                │ - gpt-5                   │      3,400 │       950 │       $0.02 │
 │          │                      │ - haiku-4-5               │            │           │             │
@@ -90,6 +90,9 @@ exit: 0
 │          │                      │ - kimi-k2                 │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - MiniMax Code       │ - MiniMax-M3              │      2,100 │       480 │       $0.00 │
+│          │                      │ - MiniMax-M3.1-Flash      │            │           │             │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - OpenClaw           │ - [openclaw]              │      5,851 │     1,337 │       $1.48 │
 │          │                      │ claude-haiku-4-5          │            │           │             │
 │          │                      │ - [openclaw]              │            │           │             │
@@ -125,7 +128,7 @@ exit: 0
 │          │                      │ - opus-4                  │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2026-01  │ All                  │                           │  1,131,553 │    23,771 │       $6.82 │
+│ 2026-01  │ All                  │                           │  1,131,853 │    23,826 │       $6.82 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Amp                │ - amp-mystery-1           │      1,700 │       470 │       $0.00 │
 │          │                      │ - gpt-5                   │            │           │             │
@@ -216,6 +219,9 @@ exit: 0
 │          │                      │ - kimi-k2                 │            │           │             │
 │          │                      │ - kimi-mystery-1          │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - MiniMax Code       │ - MiniMax-M3.1-Flash      │        300 │        55 │       $0.00 │
+│          │                      │ - minimax-mystery-1       │            │           │             │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - OpenClaw           │ - [openclaw]              │      3,273 │     1,194 │       $0.34 │
 │          │                      │ claude-haiku-4-5          │            │           │             │
 │          │                      │ - [openclaw]              │            │           │             │
@@ -257,7 +263,7 @@ exit: 0
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Kimi               │ - kimi-for-coding         │      1,000 │       500 │       $0.00 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ Total    │                      │                           │  1,262,107 │    54,392 │      $27.99 │
+│ Total    │                      │                           │  1,264,507 │    54,927 │      $27.99 │
 └──────────┴──────────────────────┴───────────────────────────┴────────────┴───────────┴─────────────┘
 
 --- stderr ---
@@ -283,6 +289,7 @@ WARN  Missing embedded pricing for grok-unknown; cost excludes this model. Run w
 WARN  Missing embedded pricing for hermes-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for kilo-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for kimi-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for minimax-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for model_placeholder_m499; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for mystery-model-9000; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for opencode-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.

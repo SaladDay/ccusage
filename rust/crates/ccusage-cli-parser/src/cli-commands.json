@@ -162,6 +162,10 @@
 			{
 				"name": "dsh",
 				"description": "Show DeepSeek Harness usage commands"
+			},
+			{
+				"name": "mcode",
+				"description": "Show MiniMax Code usage commands"
 			}
 		]
 	},
@@ -990,6 +994,43 @@
 			"path": ["dsh", "session"],
 			"description": "Show DeepSeek Harness usage grouped by session",
 			"usage": "ccusage dsh session <OPTIONS>",
+			"options": "agent_options"
+		},
+		{
+			"path": ["mcode"],
+			"description": "Usage reports for MiniMax Code.",
+			"usage": "ccusage mcode <COMMANDS>",
+			"commands": [
+				{
+					"name": "daily",
+					"description": "Show MiniMax Code usage grouped by date"
+				},
+				{
+					"name": "monthly",
+					"description": "Show MiniMax Code usage grouped by month"
+				},
+				{
+					"name": "session",
+					"description": "Show MiniMax Code usage grouped by session"
+				}
+			]
+		},
+		{
+			"path": ["mcode", "daily"],
+			"description": "Show MiniMax Code usage grouped by date",
+			"usage": "ccusage mcode daily <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["mcode", "monthly"],
+			"description": "Show MiniMax Code usage grouped by month",
+			"usage": "ccusage mcode monthly <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["mcode", "session"],
+			"description": "Show MiniMax Code usage grouped by session",
+			"usage": "ccusage mcode session <OPTIONS>",
 			"options": "agent_options"
 		}
 	]

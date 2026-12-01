@@ -7,11 +7,11 @@ exit: 0
 {
   "totals": {
     "cacheCreationTokens": 9001,
-    "cacheReadTokens": 668794,
-    "inputTokens": 1070549,
-    "outputTokens": 33097,
-    "totalCost": 15.246333500000002,
-    "totalTokens": 1787423,
+    "cacheReadTokens": 672622,
+    "inputTokens": 1071849,
+    "outputTokens": 33382,
+    "totalCost": 15.246893420000003,
+    "totalTokens": 1792836,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -32,6 +32,7 @@ exit: 0
       "hermes-mystery-1",
       "kilo-mystery-1",
       "kimi-mystery-1",
+      "minimax-mystery-1",
       "mystery-model-9000",
       "opencode-mystery-1",
       "opus",
@@ -43,8 +44,8 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 9001,
-      "cacheReadTokens": 668794,
-      "inputTokens": 1070549,
+      "cacheReadTokens": 672622,
+      "inputTokens": 1071849,
       "metadata": {
         "agents": [
           "amp",
@@ -62,6 +63,7 @@ exit: 0
           "hermes",
           "kilo",
           "kimi",
+          "mcode",
           "openclaw",
           "opencode",
           "pi",
@@ -399,6 +401,22 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
+          "cacheReadTokens": 2628,
+          "cost": 0.00030191999999999996,
+          "inputTokens": 950,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 200
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "cost": 0.000258,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.00025,
           "inputTokens": 500,
@@ -574,6 +592,15 @@ exit: 0
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.0,
+          "inputTokens": 50,
+          "missingPricing": true,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
           "inputTokens": 300,
           "missingPricing": true,
           "modelName": "opencode-mystery-1",
@@ -626,6 +653,8 @@ exit: 0
       "modelsUsed": [
         "GLM-5.3",
         "GLM-5.3-Flash",
+        "MiniMax-M3",
+        "MiniMax-M3.1-Flash",
         "[openclaw] claude-haiku-4-5-20251001",
         "[openclaw] claude-sonnet-4-20250514",
         "[openclaw] gpt-5",
@@ -678,6 +707,7 @@ exit: 0
         "kimi-for-coding",
         "kimi-k2-thinking",
         "kimi-mystery-1",
+        "minimax-mystery-1",
         "mystery-model-9000",
         "opencode-mystery-1",
         "opus",
@@ -689,10 +719,10 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 33097,
+      "outputTokens": 33382,
       "period": "2025-12-29",
-      "totalCost": 15.246333500000002,
-      "totalTokens": 1787423
+      "totalCost": 15.246893420000003,
+      "totalTokens": 1792836
     }
   ]
 }

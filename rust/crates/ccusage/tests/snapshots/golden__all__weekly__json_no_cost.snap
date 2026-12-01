@@ -6,11 +6,11 @@ exit: 0
 --- stdout ---
 {
   "totals": {
-    "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1262107,
-    "outputTokens": 54392,
-    "totalTokens": 2652038,
+    "cacheCreationTokens": 18065,
+    "cacheReadTokens": 1316128,
+    "inputTokens": 1264507,
+    "outputTokens": 54927,
+    "totalTokens": 2663101,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -34,6 +34,7 @@ exit: 0
       "hermes-mystery-1",
       "kilo-mystery-1",
       "kimi-mystery-1",
+      "minimax-mystery-1",
       "model_placeholder_m499",
       "mystery-model-9000",
       "opencode-mystery-1",
@@ -74,7 +75,7 @@ exit: 0
       "agent": "all",
       "cacheCreationTokens": 1264,
       "cacheReadTokens": 1093,
-      "inputTokens": 8483,
+      "inputTokens": 8583,
       "metadata": {
         "agents": [
           "amp",
@@ -92,6 +93,7 @@ exit: 0
           "hermes",
           "kilo",
           "kimi",
+          "mcode",
           "openclaw",
           "opencode",
           "pi",
@@ -167,6 +169,13 @@ exit: 0
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
+          "inputTokens": 100,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
           "inputTokens": 10,
           "missingPricing": true,
           "modelName": "antigravity-model-77",
@@ -199,6 +208,7 @@ exit: 0
       ],
       "modelsUsed": [
         "GLM-5.2",
+        "MiniMax-M3.1-Flash",
         "[openclaw] claude-opus-4-20250514",
         "[openclaw] unknown",
         "[pi] gpt-5",
@@ -212,15 +222,15 @@ exit: 0
         "kimi-k2-thinking",
         "unknown"
       ],
-      "outputTokens": 1760,
+      "outputTokens": 1810,
       "period": "2025-12-22",
-      "totalTokens": 12630
+      "totalTokens": 12780
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 16501,
-      "cacheReadTokens": 1305207,
-      "inputTokens": 1252613,
+      "cacheCreationTokens": 16801,
+      "cacheReadTokens": 1313035,
+      "inputTokens": 1254913,
       "metadata": {
         "agents": [
           "amp",
@@ -238,6 +248,7 @@ exit: 0
           "hermes",
           "kilo",
           "kimi",
+          "mcode",
           "openclaw",
           "opencode",
           "pi",
@@ -543,6 +554,13 @@ exit: 0
           "outputTokens": 185
         },
         {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 6628,
+          "inputTokens": 1950,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 400
+        },
+        {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 200,
           "inputTokens": 1600,
@@ -583,6 +601,13 @@ exit: 0
           "inputTokens": 0,
           "modelName": "grok-4.3-build",
           "outputTokens": 100
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
         },
         {
           "cacheCreationTokens": 0,
@@ -769,6 +794,14 @@ exit: 0
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
+          "inputTokens": 50,
+          "missingPricing": true,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
           "inputTokens": 60,
           "missingPricing": true,
           "modelName": "[openclaw] unknown",
@@ -819,6 +852,8 @@ exit: 0
         "GLM-5.2",
         "GLM-5.3",
         "GLM-5.3-Flash",
+        "MiniMax-M3",
+        "MiniMax-M3.1-Flash",
         "[openclaw] claude-haiku-4-5-20251001",
         "[openclaw] claude-sonnet-4-20250514",
         "[openclaw] gpt-5",
@@ -881,6 +916,7 @@ exit: 0
         "kimi-for-coding",
         "kimi-k2-thinking",
         "kimi-mystery-1",
+        "minimax-mystery-1",
         "model_placeholder_m499",
         "mystery-model-9000",
         "openai/gpt-5",
@@ -894,9 +930,9 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 52125,
+      "outputTokens": 52610,
       "period": "2025-12-29",
-      "totalTokens": 2635890
+      "totalTokens": 2646803
     },
     {
       "agent": "all",

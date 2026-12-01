@@ -157,6 +157,7 @@ dependencies = [
  "ccusage-adapter-hermes",
  "ccusage-adapter-kilo",
  "ccusage-adapter-kimi",
+ "ccusage-adapter-mcode",
  "ccusage-adapter-openclaw",
  "ccusage-adapter-opencode",
  "ccusage-adapter-pi",
@@ -373,6 +374,18 @@ dependencies = [
 
 [[package]]
 name = "ccusage-adapter-kimi"
+version = "0.0.0"
+dependencies = [
+ "ccusage-adapter-common",
+ "ccusage-core",
+ "ccusage-test-support",
+ "jiff",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "ccusage-adapter-mcode"
 version = "0.0.0"
 dependencies = [
  "ccusage-adapter-common",

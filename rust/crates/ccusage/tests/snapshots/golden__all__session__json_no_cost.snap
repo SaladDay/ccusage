@@ -3527,6 +3527,44 @@ exit: 0
       "totalTokens": 44
     },
     {
+      "agent": "mcode",
+      "cacheCreationTokens": 300,
+      "cacheReadTokens": 7700,
+      "inputTokens": 2050,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 6500,
+          "inputTokens": 1700,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 350
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 50,
+          "missingPricing": true,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M3",
+        "minimax-mystery-1"
+      ],
+      "outputTokens": 435,
+      "period": "mvs_a",
+      "totalTokens": 10485
+    },
+    {
       "agent": "opencode",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -4045,6 +4083,27 @@ exit: 0
       "totalTokens": 62
     },
     {
+      "agent": "mcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 128,
+      "inputTokens": 250,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 128,
+          "inputTokens": 250,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "outputTokens": 50,
+      "period": "mvs_child",
+      "totalTokens": 428
+    },
+    {
       "agent": "grok",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -4140,6 +4199,27 @@ exit: 0
       "outputTokens": 3,
       "period": "unknown",
       "totalTokens": 16
+    },
+    {
+      "agent": "mcode",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 100,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 100,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "outputTokens": 50,
+      "period": "mvs_stale",
+      "totalTokens": 150
     },
     {
       "agent": "gemini",
@@ -5030,11 +5110,11 @@ exit: 0
     }
   ],
   "totals": {
-    "cacheCreationTokens": 17865,
-    "cacheReadTokens": 1309200,
-    "inputTokens": 1262732,
-    "outputTokens": 54494,
-    "totalTokens": 2653785,
+    "cacheCreationTokens": 18165,
+    "cacheReadTokens": 1317028,
+    "inputTokens": 1265132,
+    "outputTokens": 55029,
+    "totalTokens": 2664848,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
@@ -5058,6 +5138,7 @@ exit: 0
       "hermes-mystery-1",
       "kilo-mystery-1",
       "kimi-mystery-1",
+      "minimax-mystery-1",
       "model_placeholder_m499",
       "mystery-model-9000",
       "opencode-mystery-1",

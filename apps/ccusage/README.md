@@ -73,6 +73,7 @@ ccusage reads local usage data from coding agent CLIs and turns it into daily, w
 | Grok Build CLI     | `ccusage grok daily`        |
 | ZCode              | `ccusage zcode daily`       |
 | DeepSeek Harness   | `ccusage dsh daily`         |
+| MiniMax Code       | `ccusage mcode daily`       |
 
 Use `ccusage daily`, `ccusage weekly`, `ccusage monthly`, or `ccusage session` to include every detected source in one report.
 Use `ccusage <agent> weekly` for a focused weekly report, such as `ccusage codex weekly`.
@@ -134,6 +135,7 @@ bunx ccusage antigravity daily
 bunx ccusage grok daily
 bunx ccusage zcode daily
 bunx ccusage dsh daily
+bunx ccusage mcode daily
 bunx ccusage pi daily --pi-path /path/to/sessions
 bunx ccusage pi daily --pi-path /path/to/sessions,/archive/pi/sessions
 bunx ccusage pi daily --pi-agent-dir ~/.pi/agent

@@ -1,0 +1,126 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage mcode daily --offline --json --mode display
+---
+exit: 0
+--- stdout ---
+{
+  "daily": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "date": "2025-12-27",
+      "inputTokens": 100,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 100,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "outputTokens": 50,
+      "totalCost": 0.0,
+      "totalTokens": 150
+    },
+    {
+      "cacheCreationTokens": 300,
+      "cacheReadTokens": 4000,
+      "date": "2025-12-30",
+      "inputTokens": 1000,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 4000,
+          "cost": 0.0,
+          "inputTokens": 1000,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 200
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "outputTokens": 200,
+      "totalCost": 0.0,
+      "totalTokens": 5500
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3700,
+      "date": "2025-12-31",
+      "inputTokens": 1000,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2500,
+          "cost": 0.0,
+          "inputTokens": 700,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 150
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M3"
+      ],
+      "outputTokens": 230,
+      "totalCost": 0.0,
+      "totalTokens": 4930
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 128,
+      "date": "2026-01-01",
+      "inputTokens": 300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 128,
+          "cost": 0.0,
+          "inputTokens": 250,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 50,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "minimax-mystery-1"
+      ],
+      "outputTokens": 55,
+      "totalCost": 0.0,
+      "totalTokens": 483
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 300,
+    "cacheReadTokens": 7828,
+    "inputTokens": 2400,
+    "outputTokens": 535,
+    "totalCost": 0.0,
+    "totalTokens": 11063
+  }
+}
+
+--- stderr ---

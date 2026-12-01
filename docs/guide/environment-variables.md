@@ -29,6 +29,7 @@ ccusage detects supported data source files from conventional locations by defau
 | `GROK_HOME`                       | Grok Build CLI   | `~/.grok`                                                |
 | `ZCODE_HOME`                      | ZCode            | `~/.zcode`                                               |
 | `DSH_HOME`                        | DeepSeek Harness | `~/.dsh`                                                 |
+| `MINIMAX_DATA_DIR`                | MiniMax Code     | `~/.minimax`                                             |
 
 Example:
 

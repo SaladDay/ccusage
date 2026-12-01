@@ -1,0 +1,86 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage mcode weekly --offline --json --timezone Asia/Tokyo
+---
+exit: 0
+--- stdout ---
+{
+  "totals": {
+    "cacheCreationTokens": 300,
+    "cacheReadTokens": 7828,
+    "inputTokens": 2400,
+    "outputTokens": 535,
+    "totalCost": 0.0009799199999999998,
+    "totalTokens": 11063,
+    "unpricedModels": [
+      "minimax-mystery-1"
+    ]
+  },
+  "weekly": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 100,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.000044999999999999996,
+          "inputTokens": 100,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "outputTokens": 50,
+      "totalCost": 0.000044999999999999996,
+      "totalTokens": 150,
+      "week": "2025-12-22"
+    },
+    {
+      "cacheCreationTokens": 300,
+      "cacheReadTokens": 7828,
+      "inputTokens": 2300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 6628,
+          "cost": 0.0006769199999999999,
+          "inputTokens": 1950,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 400
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "cost": 0.000258,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 50,
+          "missingPricing": true,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M3",
+        "minimax-mystery-1"
+      ],
+      "outputTokens": 485,
+      "totalCost": 0.0009349199999999999,
+      "totalTokens": 10913,
+      "week": "2025-12-29"
+    }
+  ]
+}
+
+--- stderr ---

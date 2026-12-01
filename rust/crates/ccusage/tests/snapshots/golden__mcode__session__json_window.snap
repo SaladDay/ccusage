@@ -1,0 +1,86 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage mcode session --offline --json --since 20251231 --until 20260101
+---
+exit: 0
+--- stdout ---
+{
+  "sessions": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3700,
+      "inputTokens": 1050,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1200,
+          "cost": 0.000258,
+          "inputTokens": 300,
+          "modelName": "MiniMax-M3",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2500,
+          "cost": 0.00023249999999999996,
+          "inputTokens": 700,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 150
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 50,
+          "missingPricing": true,
+          "modelName": "minimax-mystery-1",
+          "outputTokens": 5
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M3",
+        "minimax-mystery-1"
+      ],
+      "outputTokens": 235,
+      "sessionId": "mvs_a",
+      "totalCost": 0.0004904999999999999,
+      "totalTokens": 4985
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 128,
+      "inputTokens": 250,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 128,
+          "cost": 0.00006941999999999998,
+          "inputTokens": 250,
+          "modelName": "MiniMax-M3.1-Flash",
+          "outputTokens": 50
+        }
+      ],
+      "modelsUsed": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "outputTokens": 50,
+      "sessionId": "mvs_child",
+      "totalCost": 0.00006941999999999998,
+      "totalTokens": 428
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 3828,
+    "inputTokens": 1300,
+    "outputTokens": 285,
+    "totalCost": 0.0005599199999999999,
+    "totalTokens": 5413,
+    "unpricedModels": [
+      "minimax-mystery-1"
+    ]
+  }
+}
+
+--- stderr ---
